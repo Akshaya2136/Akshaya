@@ -37,7 +37,7 @@
 ---
 
 ## 💌 Say Hi Anytime!
-- Let’s daydream or build something together—[LinkedIn](www.linkedin.com/in/akshaya-yammadi-149b3b340) • [GitHub](https://github.com/Akshaya2136)
+- Let’s daydream or build something together—[LinkedIn](www.linkedin.com/in/akshaya-yammadi) • [GitHub](https://github.com/Akshaya2136)
 - Got a cool idea? Let’s make tech a little softer, friendlier, and funnier, together 🌻
 
 ---
